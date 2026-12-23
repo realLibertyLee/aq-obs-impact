@@ -1,0 +1,14 @@
+{
+  "iTransformer": {
+    "source_url": "https://github.com/thuml/iTransformer",
+    "commit": "c2426e68ca13f74aaec08045c5c724d8ad328124"
+  },
+  "ModernTCN": {
+    "source_url": "https://github.com/luodhhh/ModernTCN",
+    "commit": "56a9a2c018385cd5acef015378cae7f084d1b11c"
+  },
+  "LTSF-Linear": {
+    "source_url": "https://github.com/cure-lab/LTSF-Linear",
+    "commit": "0c113668a3b88c4c4ee586b8c5ec3e539c4de5a6"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "spec1": {
+    "depth": 6,
+    "id": "h01",
+    "iterations": 2000,
+    "l2_leaf_reg": 3,
+    "learning_rate": 0.01,
+    "patience": 100,
+    "random_strength": 1.0
+  },
+  "spec2": {
+    "depth": 6,
+    "id": "h05",
+    "iterations": 3000,
+    "l2_leaf_reg": 10,
+    "learning_rate": 0.03,
+    "patience": 100,
+    "random_strength": 1.0
+  },
+  "spec3": {
+    "batch_size": 64,
+    "d_model": 32,
+    "id": "h05",
+    "kernel": 5,
+    "learning_rate": 0.0001,
+    "max_epochs": 150,
+    "patience": 15,
+    "weight_decay": 0.0001
+  },
+  "spec4": {
+    "batch_size": 128,
+    "d_model": 32,
+    "id": "h01",
+    "kernel": 7,
+    "learning_rate": 0.001,
+    "max_epochs": 60,
+    "patience": 10,
+    "weight_decay": 0
+  },
+  "spec5": {
+    "id": "fixed",
+    "weight": "TabICL"
+  },
+  "spec6": {
+    "id": "fixed",
+    "weight": "TabPFN"
+  },
+  "spec7": {
+    "batch_size": 128,
+    "d_model": 64,
+    "id": "h04",
+    "kernel": 13,
+    "learning_rate": 0.0003,
+    "max_epochs": 150,
+    "patience": 10,
+    "weight_decay": 0
+  },
+  "spec8": {
+    "batch_size": 128,
+    "d_model": 128,
+    "id": "h07",
+    "kernel": 25,
+    "learning_rate": 0.001,
+    "max_epochs": 120,
+    "patience": 12,
+    "weight_decay": 0.0001
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "CatBoost_h01": {
+    "id": "h01",
+    "depth": 6,
+    "learning_rate": 0.01,
+    "iterations": 2000,
+    "l2_leaf_reg": 3,
+    "random_strength": 1.0,
+    "patience": 100
+  },
+  "CatBoost_h05": {
+    "id": "h05",
+    "depth": 6,
+    "learning_rate": 0.03,
+    "iterations": 3000,
+    "l2_leaf_reg": 10,
+    "random_strength": 1.0,
+    "patience": 100
+  },
+  "DLinear_h01": {
+    "id": "h01",
+    "d_model": 32,
+    "kernel": 7,
+    "learning_rate": 0.001,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "max_epochs": 60,
+    "patience": 10
+  },
+  "DLinear_h05": {
+    "id": "h05",
+    "d_model": 32,
+    "kernel": 5,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 150,
+    "patience": 15
+  },
+  "GRU-D_h01": {
+    "id": "h01",
+    "d_model": 32,
+    "kernel": 7,
+    "learning_rate": 0.001,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "max_epochs": 60,
+    "patience": 10
+  },
+  "GRU-D_h07": {
+    "id": "h07",
+    "d_model": 128,
+    "kernel": 25,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "max_epochs": 120,
+    "patience": 12
+  },
+  "ModernTCN_h01": {
+    "id": "h01",
+    "d_model": 32,
+    "kernel": 7,
+    "learning_rate": 0.001,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "max_epochs": 60,
+    "patience": 10
+  },
+  "ModernTCN_h02": {
+    "id": "h02",
+    "d_model": 32,
+    "kernel": 7,
+    "learning_rate": 0.001,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "patience": 10
+  },
+  "iTransformer_h01": {
+    "id": "h01",
+    "d_model": 32,
+    "kernel": 7,
+    "learning_rate": 0.001,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "max_epochs": 60,
+    "patience": 10
+  },
+  "iTransformer_h04": {
+    "id": "h04",
+    "d_model": 64,
+    "kernel": 13,
+    "learning_rate": 0.0003,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "max_epochs": 150,
+    "patience": 10
+  }
+}

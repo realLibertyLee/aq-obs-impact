@@ -1,0 +1,10 @@
+comparison,collection,left_group,cases_left,response_left,right_group,cases_right,response_right,difference,low,high
+primary,EPA,Crosses sunrise or sunset,266,12.55,No crossing,259,14.89,-2.34,-36.56,29.83
+primary,EEA standard,Crosses sunrise or sunset,808,13.02,No crossing,839,5.58,7.43,-7.13,20.80
+primary,EEA stable,Crosses sunrise or sunset,845,3.71,No crossing,826,4.14,-0.43,-14.20,12.55
+rise_set,EPA,Night to day (sunrise),88,39.37,Day to night (sunset),83,-13.44,52.80,-2.55,94.99
+rise_set,EEA standard,Night to day (sunrise),364,25.79,Day to night (sunset),384,-3.02,28.81,5.98,47.29
+rise_set,EEA stable,Night to day (sunrise),401,20.36,Day to night (sunset),390,-12.01,32.38,11.84,53.23
+tday,EPA,Current hour in daylight,276,32.22,Current hour at night,270,-4.85,37.07,5.26,65.07
+tday,EEA standard,Current hour in daylight,816,19.83,Current hour at night,814,-3.73,23.56,7.43,38.71
+tday,EEA stable,Current hour in daylight,848,13.60,Current hour at night,792,-7.15,20.75,6.70,35.83

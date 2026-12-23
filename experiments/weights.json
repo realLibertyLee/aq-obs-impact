@@ -1,0 +1,26 @@
+{
+  "chronos": {
+    "repo": "amazon/chronos-2",
+    "commit": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "bytes": 477930472
+  },
+  "gamma": {
+    "repo": "theforecastingcompany/t0-gamma",
+    "commit": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+    "bytes": 1022492908
+  },
+  "TabPFN": {
+    "package": "tabpfn",
+    "version": "8.0.8",
+    "checkpoint_filename": "tabpfn-v3-regressor-v3_default.ckpt",
+    "checkpoint_bytes": 233289807,
+    "source_url": "https://huggingface.co/Prior-Labs/tabpfn_3"
+  },
+  "TabICL": {
+    "package": "tabicl",
+    "version": "2.1.1",
+    "checkpoint_filename": "tabicl-regressor-v2-20260212.ckpt",
+    "checkpoint_bytes": 114324594,
+    "source_url": "https://huggingface.co/jingang/TabICL"
+  }
+}
