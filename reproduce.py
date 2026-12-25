@@ -13,8 +13,8 @@ SCRIPTS = ROOT / "analysis"
 RESULTS = ROOT / "results"
 # Scripts within a group share intermediate files. Run groups in the order of the paper.
 STEPS = {
-    "coverage": ("choices", "america", "observed", "europe"),
-    "timing": ("accounting", "coverage", "timing", "other_models"),
+    "coverage": ("choices", "america", "observed", "europe", "support"),
+    "timing": ("accounting", "coverage", "timing", "other_models", "local_timing"),
     "sources": ("sources", "omissions"),
     "pollutants": ("pollutants",),
     "daylight": (
@@ -71,19 +71,24 @@ def run(work):
                 "influence": 9,
                 "longer_window_pct": 24,
                 "matching": 15,
+                "three_readings": 1,
+                "fitted_joint": 6,
                 "net_shares": 9,
                 "timing": 1152,
             }
             sizes = {p.stem: len(pd.read_csv(p)) for p in references}
             if sizes != expected:
                 raise ValueError(f"Unexpected timing tables or row counts: {sizes}")
+            for reference in references:
+                if reference.stem in {"three_readings", "fitted_joint"}:
+                    compare_table(work, reference)
         else:
             for reference in references:
                 compare_table(work, reference)
         count += len(references)
         print(f"{name}: {len(references)} tables verified", flush=True)
-    assert count == 32
-    print("All 32 tables verified.")
+    assert count == 38
+    print("All 38 tables verified.")
 
 
 if __name__ == "__main__":
